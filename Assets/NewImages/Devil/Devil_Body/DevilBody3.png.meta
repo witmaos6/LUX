@@ -1,0 +1,757 @@
+fileFormatVersion: 2
+guid: 92211bba9700dee4e8c7ccdb9d023767
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8016912877095779553
+    second: DevilBody3_0
+  - first:
+      213: -1678265071207603898
+    second: DevilBody3_1
+  - first:
+      213: -3239988946502972076
+    second: DevilBody3_2
+  - first:
+      213: -5293031194185609110
+    second: DevilBody3_3
+  - first:
+      213: 8222332468100249091
+    second: DevilBody3_4
+  - first:
+      213: -789500771448647399
+    second: DevilBody3_5
+  - first:
+      213: 4562101928238346733
+    second: DevilBody3_6
+  - first:
+      213: 4623554077841127068
+    second: DevilBody3_7
+  - first:
+      213: 3542985911426484245
+    second: DevilBody3_8
+  - first:
+      213: 1688164892544877762
+    second: DevilBody3_9
+  - first:
+      213: -2158894538673303074
+    second: DevilBody3_10
+  - first:
+      213: -4798606529753039225
+    second: DevilBody3_11
+  - first:
+      213: 3334680975165870810
+    second: DevilBody3_12
+  - first:
+      213: 684187446013218551
+    second: DevilBody3_13
+  - first:
+      213: 4199907372410242625
+    second: DevilBody3_14
+  - first:
+      213: -4364039706899201306
+    second: DevilBody3_15
+  - first:
+      213: -8071981413149742935
+    second: DevilBody3_16
+  - first:
+      213: -8997341570583240780
+    second: DevilBody3_17
+  - first:
+      213: -6482116121755791521
+    second: DevilBody3_18
+  - first:
+      213: -1599700305589564341
+    second: DevilBody3_19
+  - first:
+      213: 4497997056020369891
+    second: DevilBody3_20
+  - first:
+      213: 1748248513626647600
+    second: DevilBody3_21
+  - first:
+      213: -6673309512627675433
+    second: DevilBody3_22
+  - first:
+      213: 4640425428886818961
+    second: DevilBody3_23
+  - first:
+      213: -2175269729401302324
+    second: DevilBody3_24
+  - first:
+      213: -7663942495745656701
+    second: DevilBody3_25
+  - first:
+      213: -586423923689932499
+    second: DevilBody3_26
+  - first:
+      213: -4105638637103027094
+    second: DevilBody3_27
+  - first:
+      213: 4201391902636149610
+    second: DevilBody3_28
+  - first:
+      213: -7161493684268007500
+    second: DevilBody3_29
+  - first:
+      213: 1969493930478587164
+    second: DevilBody3_30
+  - first:
+      213: -4434005268658455355
+    second: DevilBody3_31
+  - first:
+      213: 6746458050330857198
+    second: DevilBody3_32
+  - first:
+      213: 1663151965858413817
+    second: DevilBody3_33
+  - first:
+      213: 4325075803646349866
+    second: DevilBody3_34
+  - first:
+      213: -5129496183249007344
+    second: DevilBody3_35
+  - first:
+      213: -8827405771151247525
+    second: DevilBody3_36
+  - first:
+      213: 5089649277938805785
+    second: DevilBody3_37
+  - first:
+      213: -9095383874560919299
+    second: DevilBody3_38
+  - first:
+      213: 6632569295584684919
+    second: DevilBody3_39
+  - first:
+      213: -8861988356198531839
+    second: DevilBody3_40
+  - first:
+      213: 3519837563645422293
+    second: DevilBody3_41
+  - first:
+      213: 6523695617258272703
+    second: DevilBody3_42
+  - first:
+      213: -4549232590115080666
+    second: DevilBody3_43
+  - first:
+      213: -3161446651372217447
+    second: DevilBody3_44
+  - first:
+      213: -2784162669620152804
+    second: DevilBody3_45
+  - first:
+      213: 8091306230655438746
+    second: DevilBody3_46
+  - first:
+      213: -4087983830560695024
+    second: DevilBody3_47
+  - first:
+      213: 7057143704760865858
+    second: DevilBody3_48
+  - first:
+      213: 1532163091953631566
+    second: DevilBody3_49
+  - first:
+      213: -2238074277769253229
+    second: DevilBody3_50
+  - first:
+      213: 3200444197605367201
+    second: DevilBody3_51
+  - first:
+      213: -41128609105406033
+    second: DevilBody3_52
+  - first:
+      213: 376651322406722926
+    second: DevilBody3_53
+  - first:
+      213: -5177888386556829519
+    second: DevilBody3_54
+  - first:
+      213: -3192149702810545484
+    second: DevilBody3_55
+  - first:
+      213: -3956233164711383866
+    second: DevilBody3_56
+  - first:
+      213: -5965138628434268466
+    second: DevilBody3_57
+  - first:
+      213: -3163855671284047130
+    second: DevilBody3_58
+  - first:
+      213: -8937767889691841619
+    second: DevilBody3_59
+  - first:
+      213: -3084260667471781713
+    second: DevilBody3_60
+  - first:
+      213: 3810624905763241480
+    second: DevilBody3_61
+  - first:
+      213: -4947643808314344381
+    second: DevilBody3_62
+  - first:
+      213: -425410127911593543
+    second: DevilBody3_63
+  - first:
+      213: 7874727211027064445
+    second: DevilBody3_64
+  - first:
+      213: 8731658977025639358
+    second: DevilBody3_65
+  - first:
+      213: 3024816641709789570
+    second: DevilBody3_66
+  - first:
+      213: 1390604579305953001
+    second: DevilBody3_67
+  - first:
+      213: 888700288817473799
+    second: DevilBody3_68
+  - first:
+      213: -3803468957790096906
+    second: DevilBody3_69
+  - first:
+      213: -4144795614657214422
+    second: DevilBody3_70
+  - first:
+      213: 3858125380274422098
+    second: DevilBody3_71
+  - first:
+      213: -1705183901539636261
+    second: DevilBody3_72
+  - first:
+      213: -2803738468393436394
+    second: DevilBody3_73
+  - first:
+      213: -5000992378408858509
+    second: DevilBody3_74
+  - first:
+      213: -2597574293732393061
+    second: DevilBody3_75
+  - first:
+      213: -1190105993502056946
+    second: DevilBody3_76
+  - first:
+      213: 7041136487837518942
+    second: DevilBody3_77
+  - first:
+      213: -4939081425532359005
+    second: DevilBody3_78
+  - first:
+      213: 8251663398186581892
+    second: DevilBody3_79
+  - first:
+      213: 4663580609305241377
+    second: DevilBody3_80
+  - first:
+      213: 3133805415265215037
+    second: DevilBody3_81
+  - first:
+      213: 5403971928935578953
+    second: DevilBody3_82
+  - first:
+      213: -9221868259469172500
+    second: DevilBody3_83
+  - first:
+      213: -5623876857611638687
+    second: DevilBody3_84
+  - first:
+      213: -989150455369862469
+    second: DevilBody3_85
+  - first:
+      213: -1176659011294991773
+    second: DevilBody3_86
+  - first:
+      213: -7328755301218703092
+    second: DevilBody3_87
+  - first:
+      213: 5604473093875000455
+    second: DevilBody3_88
+  - first:
+      213: -4342223749656902349
+    second: DevilBody3_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DevilBody3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f138375b6343eb090800000000000000
+      internalID: -8016912877095779553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641a9bf3fca95b8e0800000000000000
+      internalID: -1678265071207603898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d8f77283f3903d0800000000000000
+      internalID: -3239988946502972076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60518d2c206b86b0800000000000000
+      internalID: -5293031194185609110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306b642e0d79b1270800000000000000
+      internalID: 8222332468100249091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91118e73b312b05f0800000000000000
+      internalID: -789500771448647399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_6
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de175cd5887df4f30800000000000000
+      internalID: 4562101928238346733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_7
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c967789efe92a2040800000000000000
+      internalID: 4623554077841127068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5180ac63ae63b2130800000000000000
+      internalID: 3542985911426484245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c44c6686019d6710800000000000000
+      internalID: 1688164892544877762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_10
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1d8dafad01a02e0800000000000000
+      internalID: -2158894538673303074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_11
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e333909cce76db0800000000000000
+      internalID: -4798606529753039225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2d304ddaa274e20800000000000000
+      internalID: 3334680975165870810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe466f6bd8be7900800000000000000
+      internalID: 684187446013218551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_14
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1468e0ec081194a30800000000000000
+      internalID: 4199907372410242625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevilBody3_15
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2c29c1201df63c0800000000000000
+      internalID: -4364039706899201306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e52b8f8f9287d9d4191d671896f0d917
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      DevilBody3_0: -8016912877095779553
+      DevilBody3_1: -1678265071207603898
+      DevilBody3_10: -2158894538673303074
+      DevilBody3_11: -4798606529753039225
+      DevilBody3_12: 3334680975165870810
+      DevilBody3_13: 684187446013218551
+      DevilBody3_14: 4199907372410242625
+      DevilBody3_15: -4364039706899201306
+      DevilBody3_2: -3239988946502972076
+      DevilBody3_3: -5293031194185609110
+      DevilBody3_4: 8222332468100249091
+      DevilBody3_5: -789500771448647399
+      DevilBody3_6: 4562101928238346733
+      DevilBody3_7: 4623554077841127068
+      DevilBody3_8: 3542985911426484245
+      DevilBody3_9: 1688164892544877762
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

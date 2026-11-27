@@ -59,10 +59,6 @@ public class PasswordUIController : MonoBehaviour
         {
             ReceiveKeyboardInput(KeypadButtonType.Confirm, string.Empty);
         }
-        else if (keyboard.escapeKey.wasPressedThisFrame)
-        {
-            ReceiveKeyboardInput(KeypadButtonType.Cancel, string.Empty);
-        }
     }
 
     private void ReceiveKeyboardInput(KeypadButtonType type, string value)

@@ -103,9 +103,9 @@ TextureImporter:
       name: Flashlight_0
       rect:
         serializedVersion: 2
-        x: 182
+        x: 152
         y: 158
-        width: 1759
+        width: 1813
         height: 472
       alignment: 0
       pivot: {x: 0.5, y: 0.5}

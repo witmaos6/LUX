@@ -144,6 +144,7 @@ public class RandomPatrolDevil : MonoBehaviour, ISuspicionReceiver, IDevilInterf
             if (controller != null)
             {
                 controller.Dead();
+                devilSound.AudioStop();
             }
         }
     }

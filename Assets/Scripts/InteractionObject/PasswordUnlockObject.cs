@@ -21,6 +21,8 @@ public class PasswordUnlockObject : InteractionObject
     public float dispatchSoundRange = 30f;
     public AudioClip audioClip;
 
+    bool passwordSuccess = false;
+
     private void Awake()
     {
         interactionType = InteractionType.InteractionKey;
@@ -32,6 +34,11 @@ public class PasswordUnlockObject : InteractionObject
     }
     public override void ActivateInteraction(GameObject tryObject)
     {
+        if(passwordSuccess == true)
+        {
+            EndInteraction();
+            return;
+        }
         if(passwordKeypad != null)
         {
             uiInstance = Instantiate(passwordKeypad, canvasTransform);
@@ -84,7 +91,9 @@ public class PasswordUnlockObject : InteractionObject
 
     private void OnUnlockSuccess()
     {
-        if(passwordSuccessEvent != null)
+        passwordSuccess = true;
+
+        if (passwordSuccessEvent != null)
         {
             GameEventManager.Raise(passwordSuccessEvent);
         }

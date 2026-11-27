@@ -211,6 +211,7 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
             if (controller != null)
             {
                 controller.Dead();
+                devilSound.AudioStop();
             }
         }
     }

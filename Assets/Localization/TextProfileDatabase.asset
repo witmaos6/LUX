@@ -213,11 +213,15 @@ MonoBehaviour:
     profile: Interface.Menu.Button
   - key: Interface.KeyBinding.Close
     profile: Interface.Menu.Button
+  - key: Interface.KeyBinding.Move
+    profile: Interface.Menu.Button
   - key: Interface.Game.Restart
     profile: Interface.Menu.Button
   - key: Interface.Game.InventoryKey
     profile: Interface.Menu.Description
   - key: Interface.Game.ClueKey
+    profile: Interface.Menu.Description
+  - key: Interface.Game.ClueReadKey
     profile: Interface.Menu.Description
   - key: Interface.Game.Menu
     profile: Interface.Menu.Description

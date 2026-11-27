@@ -557,6 +557,8 @@ public class Devil : MonoBehaviour, IDevilInterface
         if (isNormalPlayer || canExecuteHiddenPlayer)
         {
             controller.Dead();
+            GetComponent<RespawnOverrideOnKill>()?.Apply();
+            devilSound.AudioStop();
 
             if (controller.GetState() == PlayerController.PlayerState.Dead)
                 ChangeState(DevilState.Execute);

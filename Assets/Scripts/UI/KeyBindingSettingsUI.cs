@@ -15,6 +15,9 @@ public class KeyBindingSettingsUI : MonoBehaviour
         public GameBinding binding = GameBinding.Interaction;
         public Button rebindButton = null;
         public TMP_Text keyText = null;
+
+        [NonSerialized] public ColorBlock originalColors;
+        [NonSerialized] public bool hasOriginalColors;
     }
 
     [Header("Canvas UI References")]
@@ -33,8 +36,12 @@ public class KeyBindingSettingsUI : MonoBehaviour
     [Header("Behaviour")]
     [SerializeField] private bool hidePanelOnStart = true;
 
+    [Header("Selected Button Visual")]
+    [SerializeField] private Color selectedButtonColor = new Color(1f, 0.75f, 0.2f, 1f);
+
     private IDisposable listenOperation;
     private int inputConsumedFrame = -1;
+    private BindingRow listeningRow;
 
     public static bool IsCapturingInput { get; private set; }
     public static bool ConsumedGameplayInputThisFrame { get; private set; }
@@ -58,8 +65,8 @@ public class KeyBindingSettingsUI : MonoBehaviour
             if (row.rebindButton == null)
                 continue;
 
-            GameBinding binding = row.binding;
-            row.rebindButton.onClick.AddListener(() => BeginListening(binding));
+            BindingRow capturedRow = row;
+            row.rebindButton.onClick.AddListener(() => BeginListening(capturedRow));
         }
 
         if (hidePanelOnStart && settingsPanel != null)
@@ -83,7 +90,7 @@ public class KeyBindingSettingsUI : MonoBehaviour
         if (settingsPanel != null)
             settingsPanel.SetActive(true);
 
-        SetHint(hintTextMessageRef); // LocaleService ÂüÁ¶·Î º¯°æ
+        SetHint(hintTextMessageRef); // LocaleService ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½
         Refresh();
     }
 
@@ -111,9 +118,11 @@ public class KeyBindingSettingsUI : MonoBehaviour
         }
     }
 
-    private void BeginListening(GameBinding binding)
+    private void BeginListening(BindingRow row)
     {
         StopListening();
+        listeningRow = row;
+        SetListeningVisual(row, true);
         IsCapturingInput = true;
         ConsumedGameplayInputThisFrame = false;
         SetHint(hintTextMessageRef);
@@ -127,19 +136,56 @@ public class KeyBindingSettingsUI : MonoBehaviour
 
             if (control.device is not Keyboard)
             {
+                ClearListeningVisual();
                 SetHint(hintErrorMessageRef);
                 return;
             }
 
             if (control == Keyboard.current.escapeKey)
             {
+                ClearListeningVisual();
                 SetHint(hintTextMessageRef);
                 return;
             }
 
-            KeyBindingSettings.Set(binding, control.path);
+            KeyBindingSettings.Set(row.binding, control.path);
+            ClearListeningVisual();
             SetHint(hintTextMessageRef);
         });
+    }
+
+    private void SetListeningVisual(BindingRow row, bool selected)
+    {
+        if (row == null || row.rebindButton == null)
+            return;
+
+        if (!row.hasOriginalColors)
+        {
+            row.originalColors = row.rebindButton.colors;
+            row.hasOriginalColors = true;
+        }
+
+        if (!selected)
+        {
+            row.rebindButton.colors = row.originalColors;
+            return;
+        }
+
+        ColorBlock colors = row.originalColors;
+        colors.normalColor = selectedButtonColor;
+        colors.highlightedColor = selectedButtonColor;
+        colors.selectedColor = selectedButtonColor;
+        colors.pressedColor = selectedButtonColor;
+        row.rebindButton.colors = colors;
+    }
+
+    private void ClearListeningVisual()
+    {
+        if (listeningRow == null)
+            return;
+
+        SetListeningVisual(listeningRow, false);
+        listeningRow = null;
     }
 
     private void SetHint(LocalizedString messageRef)
@@ -155,6 +201,7 @@ public class KeyBindingSettingsUI : MonoBehaviour
         listenOperation?.Dispose();
         listenOperation = null;
         IsCapturingInput = false;
+        ClearListeningVisual();
     }
 
     private void LateUpdate()

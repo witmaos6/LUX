@@ -50,6 +50,7 @@ public class PlayerController : MonoBehaviour
 
     public Transform canvasTransform;
     public GameObject resurrectionUI;
+    private GameObject resurrectionUIInstance;
 
     [Header("Inventory")]
     [SerializeField] private InventoryItemDatabase inventoryItemDatabase;
@@ -122,12 +123,12 @@ public class PlayerController : MonoBehaviour
     public void ResurrectionEvent()
     {
         if (canvasTransform == null)
-            canvasTransform = GameObject.Find("Canvas").transform;
+            canvasTransform = GameObject.Find("Canvas")?.transform;
 
-        if(canvasTransform != null && resurrectionUI != null)
+        if (canvasTransform != null && resurrectionUI != null && resurrectionUIInstance == null)
         {
-            resurrectionUI = Instantiate(resurrectionUI, canvasTransform);
-            Destroy(resurrectionUI, 3f);
+            resurrectionUIInstance = Instantiate(resurrectionUI, canvasTransform);
+            Destroy(resurrectionUIInstance, 3f);
         }
     }
 
@@ -398,6 +399,13 @@ public class PlayerController : MonoBehaviour
 
                 FlashlightVisibilityService.Register(flashlightInstance);
             }
+            if (flashlightInstance.activeInHierarchy && resurrectionUIInstance != null)
+            {
+                resurrectionUIInstance.SetActive(false);
+                Destroy(resurrectionUIInstance);
+                resurrectionUIInstance = null;
+            }
+
             audioSource.PlayOneShot(flashlightOnSound);
         }
     }

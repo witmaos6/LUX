@@ -211,18 +211,19 @@ MonoBehaviour:
       Test Subject: DE5i1
 
       13th Experiment
-      - XX Reaction Experiment
+      - [--] Reaction Experiment
 
-      When an XX stimulus was applied to DE5i1, a
-      substance resembling a long, red thread appeared.
+      When an [--] stimulus was applied to DE5i1,
+      a substance resembling a long, red thread appeared.
 
-      It resembled the red
-      threads intermittently observed on DE5i1, but was approximately 4-6 times as
-      long.
+      It resembled the
+      red threads intermittently observed on DE5i1, but was approximately 4-6 times
+      as long.
 
 
-      Supervisor''s Comments: A new form of red thread has been identified.
-      Further observation and experimentation on this red thread are requested.'
+      Supervisor''s Comments: A new form of red thread has been
+      identified. Further observation and experimentation on this red thread are
+      requested.'
     m_Metadata:
       m_Items: []
   - m_Id: 17081208855
@@ -231,12 +232,12 @@ MonoBehaviour:
       Test Subject: DE5i1
 
       Mentem
-      Regere Experiment - Follow-up to the 13th XX Stimulus-Response Experiment
+      Regere Experiment - Follow-up to the 13th [--] Stimulus-Response Experiment
 
       
 
       A
-      rabbit was introduced after the XX stimulus was applied. An abnormal reaction
+      rabbit was introduced after the [--] stimulus was applied. An abnormal reaction
       was observed in the rabbit that came into contact with the red thread.
 
       Subsequently,
@@ -246,18 +247,18 @@ MonoBehaviour:
       
 
       In
-      the second experiment, a death row inmate was introduced, and the XX stimulus
+      the second experiment, a death row inmate was introduced, and the [--] stimulus
       was applied. Similarly, the subject was observed to respond only to commands
       from the researcher who administered the stimulus.
 
       Based on these results,
-      it is concluded that the XX stimulus allows for direct control over the subject''s
+      it is concluded that the [--] stimulus allows for direct control over the subject''s
       behavior.
 
       
 
       The process of controlling a subject''s mind and
-      behavior through the XX stimulus is named Mentem Regere, abbreviated as Mentem.
+      behavior through the [--] stimulus is named Mentem Regere, abbreviated as Mentem.
 
       A
       subject controlled by Mentem is designated as a Servus.'
@@ -279,7 +280,7 @@ MonoBehaviour:
       to obey even commands that it cannot physically carry out.
 
       Subsequently,
-      the command ''XX'' was issued to Servus.
+      the command ''[--]'' was issued to Servus.
 
       Immediately after the command,
       a phenomenon occurred in which space warped within a radius of approximately
@@ -483,8 +484,8 @@ MonoBehaviour:
 
 
       Researcher 1: I saw
-      it in a movie. They used a hydraulic opener to force a jammed steel door open.
-      And I noticed we have the exact same opener in the warehouse.
+      it in a movie. They used a hydraulic opener to force a malfunctioning steel
+      door open. And I noticed we have the exact same opener in the storage room.
 
 
       Researcher
@@ -524,7 +525,7 @@ MonoBehaviour:
       If the power is unstable,
 
       check
-      the distribution panel
+      the switchboard
 
       in the basement power control area.'
     m_Metadata:
@@ -561,8 +562,8 @@ MonoBehaviour:
 
 
       Researcher
-      2: I asked a senior colleague, and they said it seems like no one knows what
-      it really is, not even the project lead. It sure looks like a demon, though.
+      2: I asked a senior colleague, and apparently no one knows what it really is,
+      not even the project lead. It sure looks like a demon, though.
 
 
       Researcher
@@ -718,6 +719,14 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 10884298934489093
     m_Localized: Servus Experiment Record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15497035488595968
+    m_Localized: Move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15497035551510528
+    m_Localized: Read
     m_Metadata:
       m_Items: []
   references:

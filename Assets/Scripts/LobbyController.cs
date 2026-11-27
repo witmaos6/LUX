@@ -32,6 +32,7 @@ public class LobbyController : MonoBehaviour
     {
         SaveManager.ResetSave();
         SaveManager.BeginSceneTransition();
+        TutorialManager.BeginPlaySession(mainSceneName);
         SceneManager.LoadScene(mainSceneName);
     }
 
@@ -39,6 +40,7 @@ public class LobbyController : MonoBehaviour
     {
         if (!SaveManager.HasSave) return;
         SaveManager.BeginSceneTransition();
+        TutorialManager.BeginPlaySession(mainSceneName);
         SceneManager.LoadScene(mainSceneName);
     }
 

@@ -7,7 +7,8 @@ using UnityEngine.Localization;
 public class KeyBindingText : MonoBehaviour
 {
     [SerializeField] private GameBinding binding = GameBinding.Interaction;
-    [SerializeField] private string format = "{0}";
+    [SerializeField, Tooltip("{0}: key name, {1}: localized text")]
+    private string format = "{0}{1}";
     [SerializeField] private TMP_Text tmpText;
     [SerializeField] LocalizedString keyMessageRef;
 
@@ -44,29 +45,21 @@ public class KeyBindingText : MonoBehaviour
 
     public void Refresh()
     {
+        if (tmpText == null) return;
+
         string keyName = KeyBindingSettings.GetDisplayName(binding);
-        string value = keyName;
-        if (!string.IsNullOrEmpty(format))
+        string localeText = string.Empty;
+        if (LocaleService.instance != null && keyMessageRef != null && !keyMessageRef.IsEmpty)
+            localeText = LocaleService.instance.GetLocaleText(keyMessageRef) ?? string.Empty;
+
+        try
         {
-            try
-            {
-                value = string.Format(format, keyName);
-            }
-            catch (FormatException)
-            {
-                value = keyName;
-            }
+            string displayFormat = string.IsNullOrEmpty(format) ? "{0}{1}" : format;
+            tmpText.text = string.Format(displayFormat, keyName, localeText);
         }
-
-        if (tmpText != null)
+        catch (FormatException)
         {
-            tmpText.text = value;
-            if (LocaleService.instance != null && keyMessageRef != null)
-            {
-                string keyString = LocaleService.instance.GetLocaleText(keyMessageRef);
-
-                tmpText.text += keyString;
-            }
+            tmpText.text = keyName + localeText;
         }
     }
 

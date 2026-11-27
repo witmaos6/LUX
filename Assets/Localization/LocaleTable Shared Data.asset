@@ -415,6 +415,10 @@ MonoBehaviour:
     m_Key: Interface.KeyBinding.Close
     m_Metadata:
       m_Items: []
+  - m_Id: 15497035488595968
+    m_Key: Interface.KeyBinding.Move
+    m_Metadata:
+      m_Items: []
   - m_Id: 10802572908466190
     m_Key: Interface.Game.Restart
     m_Metadata:
@@ -425,6 +429,10 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 10802572908466192
     m_Key: Interface.Game.ClueKey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15497035551510528
+    m_Key: Interface.Game.ClueReadKey
     m_Metadata:
       m_Items: []
   - m_Id: 10802572908466193

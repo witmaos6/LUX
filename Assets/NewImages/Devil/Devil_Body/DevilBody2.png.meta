@@ -1,94 +1,103 @@
 fileFormatVersion: 2
-guid: 12319c24649634e4ebaf9c97aaeac4b0
+guid: 827eadfc8afd95b4a8dcbf407e48bd68
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -166162829940458313
-    second: Devil_Breath_0
+      213: -1384358975278061373
+    second: DevilBody2_0
   - first:
-      213: 1786968873742808816
-    second: Devil_Breath_1
+      213: -1421284116005231948
+    second: DevilBody2_1
   - first:
-      213: 821959060126128300
-    second: Devil_Breath_2
+      213: 878518964440588094
+    second: DevilBody2_2
   - first:
-      213: -5161154213075939408
-    second: Devil_Breath_3
+      213: -5577728175942204857
+    second: DevilBody2_3
   - first:
-      213: 459118495458780148
-    second: Devil_Breath_4
+      213: 8859754837857814335
+    second: DevilBody2_4
   - first:
-      213: 5833927403558872528
-    second: Devil_Breath_5
+      213: 6922769157027327791
+    second: DevilBody2_5
   - first:
-      213: 8745389695827787755
-    second: Devil_Breath_6
+      213: -4670128608299450846
+    second: DevilBody2_6
   - first:
-      213: 5034948347754925343
-    second: Devil_Breath_7
+      213: -7476483938213363470
+    second: DevilBody2_7
   - first:
-      213: 3093569735480195790
-    second: Devil_Breath_8
+      213: 2795629964621285700
+    second: DevilBody2_8
   - first:
-      213: 4377072711422959677
-    second: Devil_Breath_9
+      213: 8365962082157058305
+    second: DevilBody2_9
   - first:
-      213: 8998416423536786599
-    second: Devil_Breath_10
+      213: -1718337924589400031
+    second: DevilBody2_10
   - first:
-      213: 5407357160515336318
-    second: Devil_Breath_11
+      213: -6589163420917358465
+    second: DevilBody2_11
   - first:
-      213: -5378396944144601337
-    second: Devil_Breath_12
+      213: -4371868656457233766
+    second: DevilBody2_12
   - first:
-      213: -6573155084300900279
-    second: Devil_Breath_13
+      213: 851153832337228692
+    second: DevilBody2_13
   - first:
-      213: -6570201627331887933
-    second: Devil_Breath_14
+      213: -7590160463665192758
+    second: DevilBody2_14
   - first:
-      213: 3634467144748551686
-    second: Devil_Breath_15
+      213: -933457056248244632
+    second: DevilBody2_15
   - first:
-      213: 7315832389616734758
-    second: Devil_Breath_16
+      213: 3108908377265311626
+    second: DevilBody2_16
   - first:
-      213: 5618583417770537583
-    second: Devil_Breath_17
+      213: 3976844014346154421
+    second: DevilBody2_17
   - first:
-      213: -2219358181546918032
-    second: Devil_Breath_18
+      213: 6199425055622607414
+    second: DevilBody2_18
   - first:
-      213: 4792072696596919819
-    second: Devil_Breath_19
+      213: -7500342616235968335
+    second: DevilBody2_19
   - first:
-      213: 3490135273767664627
-    second: Devil_Breath_20
+      213: 810630935493942907
+    second: DevilBody2_20
   - first:
-      213: 6651353010229502162
-    second: Devil_Breath_21
+      213: 381120756061288421
+    second: DevilBody2_21
   - first:
-      213: 660263062056859456
-    second: Devil_Breath_22
+      213: -7599756404734445304
+    second: DevilBody2_22
   - first:
-      213: 1316950223351257160
-    second: Devil_Breath_23
+      213: -5693883441503652301
+    second: DevilBody2_23
   - first:
-      213: 5291483748640509892
-    second: Devil_Breath_24
+      213: -3040581678164548830
+    second: DevilBody2_24
   - first:
-      213: 3668473152625225134
-    second: Devil_Breath_25
+      213: 8384598837166127390
+    second: DevilBody2_25
   - first:
-      213: 2357132624104016407
-    second: Devil_Breath_26
+      213: 1190310372671844463
+    second: DevilBody2_26
   - first:
-      213: 9174644407934898299
-    second: Devil_Breath_27
+      213: 5873026566361625854
+    second: DevilBody2_27
   - first:
-      213: -2976960029987199733
-    second: Devil_Breath_28
+      213: -6355652283999091931
+    second: DevilBody2_28
+  - first:
+      213: -6557643779002222251
+    second: DevilBody2_29
+  - first:
+      213: 3812016743072337038
+    second: DevilBody2_30
+  - first:
+      213: 6690372041907713900
+    second: DevilBody2_31
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -135,7 +144,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 30
+  spritePixelsToUnits: 50
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -184,13 +193,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Devil_Breath_0
+      name: DevilBody2_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 471
-        width: 209
-        height: 212
+        y: 941
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -199,20 +208,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7bc768a59cba1bdf0800000000000000
-      internalID: -166162829940458313
+      spriteID: 3c86decb8d4c9cce0800000000000000
+      internalID: -1384358975278061373
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_1
+      name: DevilBody2_1
       rect:
         serializedVersion: 2
-        x: 209
-        y: 471
-        width: 209
-        height: 212
+        x: 313
+        y: 941
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -221,20 +230,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0f6be1019b69cc810800000000000000
-      internalID: 1786968873742808816
+      spriteID: 4b26a9470a5964ce0800000000000000
+      internalID: -1421284116005231948
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_2
+      name: DevilBody2_2
       rect:
         serializedVersion: 2
-        x: 418
-        y: 471
-        width: 209
-        height: 212
+        x: 626
+        y: 941
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -243,20 +252,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ca85bb6096f286b00800000000000000
-      internalID: 821959060126128300
+      spriteID: e3fdce3f750213c00800000000000000
+      internalID: 878518964440588094
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_3
+      name: DevilBody2_3
       rect:
         serializedVersion: 2
-        x: 627
-        y: 471
-        width: 209
-        height: 212
+        x: 939
+        y: 941
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -265,20 +274,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0bf09929695ef58b0800000000000000
-      internalID: -5161154213075939408
+      spriteID: 742074ba6cde792b0800000000000000
+      internalID: -5577728175942204857
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_4
+      name: DevilBody2_4
       rect:
         serializedVersion: 2
-        x: 836
-        y: 471
-        width: 209
-        height: 212
+        x: 0
+        y: 628
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -287,20 +296,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4f3e1afc6dd1f5600800000000000000
-      internalID: 459118495458780148
+      spriteID: f374093851c24fa70800000000000000
+      internalID: 8859754837857814335
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_5
+      name: DevilBody2_5
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 471
-        width: 209
-        height: 212
+        x: 313
+        y: 628
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -309,20 +318,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0d52b86601646f050800000000000000
-      internalID: 5833927403558872528
+      spriteID: f2fe4a2bedd921060800000000000000
+      internalID: 6922769157027327791
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_6
+      name: DevilBody2_6
       rect:
         serializedVersion: 2
-        x: 1254
-        y: 471
-        width: 209
-        height: 212
+        x: 626
+        y: 628
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -331,20 +340,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bef3d22e79ddd5970800000000000000
-      internalID: 8745389695827787755
+      spriteID: 22efbee26ce503fb0800000000000000
+      internalID: -4670128608299450846
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_7
+      name: DevilBody2_7
       rect:
         serializedVersion: 2
-        x: 1463
-        y: 471
-        width: 209
-        height: 212
+        x: 939
+        y: 628
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -353,20 +362,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f1d4f5298dabfd540800000000000000
-      internalID: 5034948347754925343
+      spriteID: 2f001e568713e3890800000000000000
+      internalID: -7476483938213363470
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_8
+      name: DevilBody2_8
       rect:
         serializedVersion: 2
-        x: 1
-        y: 245
-        width: 209
-        height: 212
+        x: 0
+        y: 315
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -375,20 +384,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: eca3233b8419eea20800000000000000
-      internalID: 3093569735480195790
+      spriteID: 44980b414a21cc620800000000000000
+      internalID: 2795629964621285700
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_9
+      name: DevilBody2_9
       rect:
         serializedVersion: 2
-        x: 209
-        y: 245
-        width: 209
-        height: 212
+        x: 313
+        y: 315
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -397,20 +406,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d30eb68b07c7ebc30800000000000000
-      internalID: 4377072711422959677
+      spriteID: 109db5f503ed91470800000000000000
+      internalID: 8365962082157058305
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_10
+      name: DevilBody2_10
       rect:
         serializedVersion: 2
-        x: 418
-        y: 245
-        width: 209
-        height: 212
+        x: 626
+        y: 315
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -419,20 +428,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7ac73f1cf0cc0ec70800000000000000
-      internalID: 8998416423536786599
+      spriteID: 12054c003cc3728e0800000000000000
+      internalID: -1718337924589400031
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_11
+      name: DevilBody2_11
       rect:
         serializedVersion: 2
-        x: 627
-        y: 245
-        width: 209
-        height: 212
+        x: 939
+        y: 315
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -441,20 +450,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e787e2620baca0b40800000000000000
-      internalID: 5407357160515336318
+      spriteID: f70293197c69e84a0800000000000000
+      internalID: -6589163420917358465
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_12
+      name: DevilBody2_12
       rect:
         serializedVersion: 2
-        x: 836
-        y: 245
-        width: 209
-        height: 212
+        x: 0
+        y: 2
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -463,20 +472,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 70fe63ba9781c55b0800000000000000
-      internalID: -5378396944144601337
+      spriteID: a9ac33fbe900453c0800000000000000
+      internalID: -4371868656457233766
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_13
+      name: DevilBody2_13
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 245
-        width: 209
-        height: 212
+        x: 313
+        y: 2
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -485,20 +494,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 94821b2e64677c4a0800000000000000
-      internalID: -6573155084300900279
+      spriteID: 4934ca1a6e7efcb00800000000000000
+      internalID: 851153832337228692
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_14
+      name: DevilBody2_14
       rect:
         serializedVersion: 2
-        x: 1254
-        y: 245
-        width: 209
-        height: 212
+        x: 626
+        y: 2
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -507,20 +516,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3cc703c2e64f1d4a0800000000000000
-      internalID: -6570201627331887933
+      spriteID: ac0a50fc5455aa690800000000000000
+      internalID: -7590160463665192758
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Devil_Breath_15
+      name: DevilBody2_15
       rect:
         serializedVersion: 2
-        x: 1463
-        y: 245
-        width: 209
-        height: 212
+        x: 939
+        y: 2
+        width: 313
+        height: 313
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -529,8 +538,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 60ec096ac98307230800000000000000
-      internalID: 3634467144748551686
+      spriteID: 866dd35c0c1bb03f0800000000000000
+      internalID: -933457056248244632
       vertices: []
       indices: 
       edges: []
@@ -539,7 +548,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 882b573d72f6564419ca3f5e7259f137
+    spriteID: 6e87334de3227c44c8f15d6e99b7e331
     internalID: 0
     vertices: []
     indices: 
@@ -549,24 +558,24 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":2.0},"gridSpriteSize":{"x":209.0,"y":470.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Devil_Breath_0: -166162829940458313
-      Devil_Breath_1: 1786968873742808816
-      Devil_Breath_10: 8998416423536786599
-      Devil_Breath_11: 5407357160515336318
-      Devil_Breath_12: -5378396944144601337
-      Devil_Breath_13: -6573155084300900279
-      Devil_Breath_14: -6570201627331887933
-      Devil_Breath_15: 3634467144748551686
-      Devil_Breath_2: 821959060126128300
-      Devil_Breath_3: -5161154213075939408
-      Devil_Breath_4: 459118495458780148
-      Devil_Breath_5: 5833927403558872528
-      Devil_Breath_6: 8745389695827787755
-      Devil_Breath_7: 5034948347754925343
-      Devil_Breath_8: 3093569735480195790
-      Devil_Breath_9: 4377072711422959677
+      DevilBody2_0: -1384358975278061373
+      DevilBody2_1: -1421284116005231948
+      DevilBody2_10: -1718337924589400031
+      DevilBody2_11: -6589163420917358465
+      DevilBody2_12: -4371868656457233766
+      DevilBody2_13: 851153832337228692
+      DevilBody2_14: -7590160463665192758
+      DevilBody2_15: -933457056248244632
+      DevilBody2_2: 878518964440588094
+      DevilBody2_3: -5577728175942204857
+      DevilBody2_4: 8859754837857814335
+      DevilBody2_5: 6922769157027327791
+      DevilBody2_6: -4670128608299450846
+      DevilBody2_7: -7476483938213363470
+      DevilBody2_8: 2795629964621285700
+      DevilBody2_9: 8365962082157058305
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

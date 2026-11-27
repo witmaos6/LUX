@@ -12,6 +12,9 @@ public class DevilSound : MonoBehaviour
     private AudioSource audioSource;
     private bool playingEffectSound = false;
 
+    Coroutine detectSoundCoroutine;
+    Coroutine investigateSoundCoroutine;
+
     private void Awake()
     {
         audioSource = GetComponent<AudioSource>();
@@ -28,9 +31,9 @@ public class DevilSound : MonoBehaviour
 
     public void PlayDetectSound()
     {
-        if(playingEffectSound == false)
+        if(playingEffectSound == false && detectSoundCoroutine == null)
         {
-            StartCoroutine(SetPlayEffectSound(detectSound.length));
+            detectSoundCoroutine = StartCoroutine(SetPlayEffectSound(detectSound.length));
         }
     }
 
@@ -48,13 +51,14 @@ public class DevilSound : MonoBehaviour
         playingEffectSound = false;
         audioSource.maxDistance = prevDistance;
         audioSource.Play();
+        detectSoundCoroutine = null;
     }
 
     public void PlayInvestigateSound()
     {
-        if(playingEffectSound == false)
+        if(playingEffectSound == false && investigateSoundCoroutine == null)
         {
-            StartCoroutine(DelayInvestigateSound());
+            investigateSoundCoroutine = StartCoroutine(DelayInvestigateSound());
         }
     }
 
@@ -66,5 +70,20 @@ public class DevilSound : MonoBehaviour
         audioSource.PlayOneShot(investigateSound);
 
         StartCoroutine(SetPlayEffectSound(investigateSound.length));
+
+        investigateSoundCoroutine = null;
+    }
+
+    public void AudioStop()
+    {
+        if(detectSoundCoroutine != null)
+        {
+            detectSoundCoroutine = null;
+        }
+        if(investigateSoundCoroutine != null)
+        {
+            detectSoundCoroutine = null;
+        }
+        audioSource.Stop();
     }
 }
