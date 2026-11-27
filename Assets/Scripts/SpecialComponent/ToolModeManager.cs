@@ -20,8 +20,6 @@ public class ToolModeManager : MonoBehaviour, IModeManager
     [SerializeField] private float offDurationMin = 0.5f;
     [SerializeField] private float offDurationMax = 1.5f;
 
-    
-
     private void Awake()
     {
         toolModeLights = GetComponentsInChildren<ToolModeLight>();

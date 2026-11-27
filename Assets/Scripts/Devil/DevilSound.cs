@@ -50,13 +50,13 @@ public class DevilSound : MonoBehaviour
 
         playingEffectSound = false;
         audioSource.maxDistance = prevDistance;
-        audioSource.Play();
         detectSoundCoroutine = null;
+        audioSource.Play();
     }
 
     public void PlayInvestigateSound()
     {
-        if(playingEffectSound == false && investigateSoundCoroutine == null)
+        if (playingEffectSound == false && investigateSoundCoroutine == null)
         {
             investigateSoundCoroutine = StartCoroutine(DelayInvestigateSound());
         }
@@ -78,11 +78,13 @@ public class DevilSound : MonoBehaviour
     {
         if(detectSoundCoroutine != null)
         {
+            StopCoroutine(detectSoundCoroutine);
             detectSoundCoroutine = null;
         }
         if(investigateSoundCoroutine != null)
         {
-            detectSoundCoroutine = null;
+            StopCoroutine(investigateSoundCoroutine);
+            investigateSoundCoroutine = null;
         }
         audioSource.Stop();
     }

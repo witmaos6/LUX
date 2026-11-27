@@ -12,15 +12,14 @@ public class ServerModeManager : MonoBehaviour, IModeManager
     [SerializeField] private float xLength = 20f;
     [SerializeField] private float yLength = 20f;
 
-
     public void ModeOn()
     {
         if (modeOn == true)
             return;
         
-        modeOn = true;
+        modeOn = true;        
 
-        if(devilObject)
+        if (devilObject)
         {
             devilInstance = Instantiate(devilObject, transform, true);
             if(devilInstance != null)
