@@ -19,6 +19,12 @@ public class RandomPatrolDevil : MonoBehaviour, ISuspicionReceiver, IDevilInterf
     [SerializeField] private float arriveDistance = 0.2f;
 
     private DevilSound devilSound;
+    private PlayerController escapedPlayer;
+
+    private bool IsEscapedPlayerStillHidden =>
+        escapedPlayer != null
+        && escapedPlayer.GetState() == PlayerController.PlayerState.Hide
+        && !FlashlightVisibilityService.HasActiveFlashlight;
 
     private Rigidbody2D rb;
 
@@ -68,6 +74,9 @@ public class RandomPatrolDevil : MonoBehaviour, ISuspicionReceiver, IDevilInterf
 
     public void AddSuspicion(Vector3 sourcePosition, float range, float strength)
     {
+        if (IsEscapedPlayerStillHidden)
+            return;
+
         if (range <= 0f)
             return;
 
@@ -80,7 +89,10 @@ public class RandomPatrolDevil : MonoBehaviour, ISuspicionReceiver, IDevilInterf
 
     void Update()
     {
-        if (currentState == State.Patrol && FlashlightVisibilityService.HasActiveFlashlight)
+        if (!IsEscapedPlayerStillHidden)
+            escapedPlayer = null;
+
+        if (currentState == State.Patrol && FlashlightVisibilityService.HasActiveFlashlight && !IsEscapedPlayerStillHidden)
         {
             SetState(State.Chase);
         }
@@ -143,6 +155,14 @@ public class RandomPatrolDevil : MonoBehaviour, ISuspicionReceiver, IDevilInterf
             PlayerController controller = other.GetComponent<PlayerController>();
             if (controller != null)
             {
+                if (controller.GetState() == PlayerController.PlayerState.Hide
+                    && !FlashlightVisibilityService.HasActiveFlashlight)
+                {
+                    escapedPlayer = controller;
+                    SetState(State.Patrol);
+                    return;
+                }
+
                 controller.Dead();
                 devilSound.AudioStop();
             }

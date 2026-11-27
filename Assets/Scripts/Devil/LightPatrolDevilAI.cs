@@ -20,6 +20,11 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
     [SerializeField] private float arriveDistance = 0.2f;
     [SerializeField] private float waitAtLightTime = 1f;
 
+    [Header("Investigation")]
+    [SerializeField] private Transform investigateCenter;
+    [SerializeField, Min(0f)] private float investigateRadius = 3f;
+    [SerializeField, Min(0f)] private float investigateWaitTime = 0.5f;
+
     [Header("Suspicion")]
     [SerializeField] private float maxSuspicion = 100f;
     [SerializeField] private float chaseSuspicionThreshold = 50f;
@@ -27,6 +32,13 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
     [SerializeField] private float suspicionDecayRate = 5f;
 
     private DevilSound devilSound;
+    private PlayerController escapedPlayer;
+    private bool arePatrolLightsOn;
+
+    private bool IsEscapedPlayerStillHidden =>
+        escapedPlayer != null
+        && escapedPlayer.GetState() == PlayerController.PlayerState.Hide
+        && !FlashlightVisibilityService.HasActiveFlashlight;
 
     [Header("Runtime Debug")]
     [SerializeField] private State currentState;
@@ -35,6 +47,10 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
     private Rigidbody2D rb;
     private int currentLightIndex;
     private float waitTimer;
+    private Vector2 investigateOrigin;
+    private Vector2 investigateTarget;
+    private float investigateWaitTimer;
+    private bool hasInvestigationTarget;
     private float lastSuspicionTime = -999f;
 
     private void Awake()
@@ -55,6 +71,9 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
 
     public void AddSuspicion(Vector3 sourcePosition, float range, float strength)
     {
+        if (IsEscapedPlayerStillHidden)
+            return;
+
         if (range <= 0f)
             return;
 
@@ -88,14 +107,17 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
                 playerTransform = player.transform;
             }
         }
-        SetState(State.Investigate);
+        SetState(arePatrolLightsOn ? State.PatrolLights : State.Investigate);
     }
 
     void Update()
     {
+        if (!IsEscapedPlayerStillHidden)
+            escapedPlayer = null;
+
         UpdateSuspicionDecay();
 
-        if(currentState == State.Investigate && FlashlightVisibilityService.HasActiveFlashlight)
+        if (currentState == State.Investigate && FlashlightVisibilityService.HasActiveFlashlight && !IsEscapedPlayerStillHidden)
         {
             SetState(State.Chase);
         }
@@ -114,12 +136,14 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
 
     public void SetPatrolLights()
     {
+        arePatrolLightsOn = true;
         if (currentState != State.Chase)
             SetState(State.PatrolLights);
     }
 
     public void SetInvestigate()
     {
+        arePatrolLightsOn = false;
         if(currentState != State.Chase)
             SetState(State.Investigate);
     }
@@ -133,7 +157,7 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
                 break;
 
             case State.Investigate:
-                Stop();
+                PatrolInvestigationArea();
                 break;
 
             case State.Chase:
@@ -169,6 +193,33 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
         }
 
         MoveTo(targetLight.position, patrolSpeed);
+    }
+
+    private void PatrolInvestigationArea()
+    {
+        if (!hasInvestigationTarget)
+        {
+            investigateOrigin = investigateCenter != null ? (Vector2)investigateCenter.position : rb.position;
+            PickInvestigationTarget();
+            hasInvestigationTarget = true;
+        }
+
+        if (!HasArrived(investigateTarget))
+        {
+            MoveTo(investigateTarget, patrolSpeed);
+            return;
+        }
+
+        Stop();
+        investigateWaitTimer += Time.fixedDeltaTime;
+        if (investigateWaitTimer >= investigateWaitTime)
+            PickInvestigationTarget();
+    }
+
+    private void PickInvestigationTarget()
+    {
+        investigateTarget = investigateOrigin + Random.insideUnitCircle * investigateRadius;
+        investigateWaitTimer = 0f;
     }
 
     private void ChasePlayer()
@@ -210,6 +261,15 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
             PlayerController controller = other.GetComponent<PlayerController>();
             if (controller != null)
             {
+                if (controller.GetState() == PlayerController.PlayerState.Hide
+                    && !FlashlightVisibilityService.HasActiveFlashlight)
+                {
+                    escapedPlayer = controller;
+                    suspicion = 0f;
+                    SetState(arePatrolLightsOn ? State.PatrolLights : State.Investigate);
+                    return;
+                }
+
                 controller.Dead();
                 devilSound.AudioStop();
             }
@@ -233,6 +293,9 @@ public class LightPatrolDevilAI : MonoBehaviour, ISuspicionReceiver, IDevilInter
 
     private void SetState(State inState)
     {
+        if (inState != State.Investigate)
+            hasInvestigationTarget = false;
+
         currentState = inState;
         if(currentState == State.Chase)
         {
