@@ -4249,13 +4249,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 163757876}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 267.47812, y: 20.556362, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0.03497211, w: 0.99938834}
+  m_LocalPosition: {x: 267.47, y: 20.54, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 400351113}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -4.008}
 --- !u!212 &163757878
 SpriteRenderer:
   serializedVersion: 2
@@ -20701,7 +20701,7 @@ Transform:
   m_GameObject: {fileID: 817267710}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 280.65796, y: 20.69201, z: 0}
+  m_LocalPosition: {x: 280.73, y: 20.53, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -34189,13 +34189,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1302675888}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 198.47775, y: 20.312105, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: 0.043113112, w: 0.9990702}
+  m_LocalPosition: {x: 198.49, y: 20.22, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 400351113}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 4.942}
 --- !u!212 &1302675890
 SpriteRenderer:
   serializedVersion: 2
@@ -40478,13 +40478,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1583847919}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 218.43738, y: 20.164915, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0.07293399, w: 0.9973368}
+  m_LocalPosition: {x: 218.433, y: 20.137, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 400351113}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -8.365}
 --- !u!212 &1583847921
 SpriteRenderer:
   serializedVersion: 2
