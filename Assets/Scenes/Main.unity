@@ -220,7 +220,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8265982}
   - component: {fileID: 8265983}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: ManJumpScare
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -818,7 +818,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 26784554}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: JumpScare
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4856,7 +4856,8 @@ GameObject:
   m_Component:
   - component: {fileID: 172571066}
   - component: {fileID: 172571067}
-  m_Layer: 0
+  - component: {fileID: 172571068}
+  m_Layer: 7
   m_Name: GlassBreakJumpScrare
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4895,6 +4896,103 @@ MonoBehaviour:
   soundStrength: 1
   soundRange: 5
   sound: {fileID: 8300000, guid: 9daaf1e4f07ee174ea9893d3f00809d8, type: 3}
+--- !u!82 &172571068
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 172571065}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 0.3
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 0
+  MaxDistance: 9
+  Pan2D: 0
+  rolloffMode: 1
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &173010225
 GameObject:
   m_ObjectHideFlags: 0
@@ -8107,7 +8205,7 @@ GameObject:
   - component: {fileID: 308696962}
   - component: {fileID: 308696961}
   - component: {fileID: 308696964}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: FollowWalkSound
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20398,8 +20496,9 @@ GameObject:
   - component: {fileID: 801013572}
   - component: {fileID: 801013574}
   - component: {fileID: 801013575}
+  - component: {fileID: 801013576}
   m_Layer: 7
-  m_Name: Chain
+  m_Name: Padlock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20509,6 +20608,103 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SaveableId
   id: 14e4b925-bef5-435c-b00e-386792236350
+--- !u!82 &801013576
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 801013571}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 0
+  MaxDistance: 10
+  Pan2D: 0
+  rolloffMode: 1
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &816209643
 GameObject:
   m_ObjectHideFlags: 0
@@ -23233,7 +23429,7 @@ GameObject:
   m_Component:
   - component: {fileID: 909153564}
   - component: {fileID: 909153563}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: DevilEyeEvent
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -25868,7 +26064,7 @@ GameObject:
   - component: {fileID: 1014458054}
   - component: {fileID: 1014458056}
   - component: {fileID: 1014458055}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: FallDownDirector
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29014,6 +29210,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FallDown_0
       objectReference: {fileID: 0}
+    - target: {fileID: 14709514144312690, guid: 654313ae49987e84885c8928b8fd0b10, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 4985661606998583940, guid: 654313ae49987e84885c8928b8fd0b10, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -31930,7 +32130,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1242429160}
   - component: {fileID: 1242429161}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: JumpScareImage_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}

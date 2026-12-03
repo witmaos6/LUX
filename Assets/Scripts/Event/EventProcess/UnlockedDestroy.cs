@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[RequireComponent(typeof(AudioSource))]
 public class UnlockedDestroy : MonoBehaviour
 {
     public GameEvent unlockEvent;
@@ -10,18 +11,29 @@ public class UnlockedDestroy : MonoBehaviour
 
     public AudioClip sound;
 
+    AudioSource audioSource;
+
     private void OnEnable() => GameEventManager.Subscribe(unlockEvent, Unlocked);
     private void OnDisable() => GameEventManager.Unsubscribe(unlockEvent, Unlocked);
+
+    private void Start()
+    {
+        audioSource = GetComponent<AudioSource>();
+        audioSource.spatialBlend = 1f;
+        audioSource.clip = sound;
+        audioSource.loop = false;
+        audioSource.playOnAwake = false;
+    }
 
     void Unlocked()
     {
         if (sound != null)
         {
-            AudioSource.PlayClipAtPoint(sound, transform.position);
+            audioSource.Play();
         }
 
         DevilDispatcher.Instance.NotifySuspicionSource(transform.position, soundRange, soundStrength);
 
-        Destroy(gameObject, 0.1f);
+        Destroy(gameObject, sound.length);
     }
 }
